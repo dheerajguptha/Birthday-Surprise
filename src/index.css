@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink-bg: #FFE8F0;
+  --color-pink-soft: #FFF4F7;
+  --color-cream: #FFFBF7;
+  --color-peach: #FFE6DA;
+  --color-rose-soft: #F9A8D4;
+  --color-rose-accent: #EC6B9E;
+  --color-rose-deep: #B84273;
+  --color-ink-berry: #5B2B42;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-cursive: "Dancing Script", cursive;
+  --font-lucida: "Lucida Handwriting", "Lucida Calligraphy", "Lucida Bright", "Lucida Sans", "Caveat", cursive, serif;
+  --font-sans: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #FFE8F0;
+    color: #5B2B42;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.pastel-story-bg {
+  background:
+    radial-gradient(circle at 18% 15%, rgba(255, 230, 218, 0.72) 0%, transparent 45%),
+    radial-gradient(circle at 84% 22%, rgba(255, 255, 255, 0.65) 0%, transparent 40%),
+    radial-gradient(circle at 50% 88%, rgba(251, 207, 232, 0.55) 0%, transparent 50%),
+    linear-gradient(165deg, #FFEBF2 0%, #FFE0EB 48%, #FFE8E1 100%);
+}
+
+.cream-paper-texture {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 234, 240, 0.5) 0%, transparent 55%),
+    linear-gradient(180deg, #FFFDFB 0%, #FFF7F4 100%);
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 3.6s ease-in-out infinite;
+}
+
+@keyframes shimmerPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.12);
+  }
+}
+
+.animate-shimmer-pulse {
+  animation: shimmerPulse 2.8s ease-in-out infinite;
+}
+
+/* Subtle custom scrollbar for long birthday letters */
+.letter-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.letter-scroll::-webkit-scrollbar-track {
+  background: rgba(244, 114, 182, 0.08);
+  border-radius: 9999px;
+}
+.letter-scroll::-webkit-scrollbar-thumb {
+  background: rgba(236, 107, 158, 0.32);
+  border-radius: 9999px;
+}
